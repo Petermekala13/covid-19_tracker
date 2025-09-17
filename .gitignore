@@ -1,0 +1,5 @@
+node_modules/
+.env
+dist/
+*.log
+.DS_Storegit add . && git commit -m "Initial setup" && git remote add origin https://github.com/yourusername/covid-tracker-pro.git && git push -u origin main
